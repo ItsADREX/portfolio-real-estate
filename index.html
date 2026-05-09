@@ -11,8 +11,27 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
 <script src="https://cdn.tailwindcss.com"></script>
-<script src="script.js"></script>
-
+<script>tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          serif: ['Fraunces', 'Georgia', 'serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif']
+        },
+        colors: {
+          cream: '#f7f3ec',
+          paper: '#fbf8f3',
+          ink: '#1a1814',
+          charcoal: '#2a2620',
+          mist: '#e8e2d6',
+          stone: '#8a8275',
+          terracotta: '#c8553d',
+          clay: '#b04a36',
+          sage: '#8b9d83'
+        }
+      }
+    }
+  };</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -395,5 +414,6 @@
   </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

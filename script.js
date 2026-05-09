@@ -1,27 +1,4 @@
-tailwind.config = {
-    theme: {
-      extend: {
-        fontFamily: {
-          serif: ['Fraunces', 'Georgia', 'serif'],
-          sans: ['Inter', 'system-ui', 'sans-serif']
-        },
-        colors: {
-          cream: '#f7f3ec',
-          paper: '#fbf8f3',
-          ink: '#1a1814',
-          charcoal: '#2a2620',
-          mist: '#e8e2d6',
-          stone: '#8a8275',
-          terracotta: '#c8553d',
-          clay: '#b04a36',
-          sage: '#8b9d83'
-        }
-      }
-    }
-  };
-
-/* ---- next block ---- */
-
+document.addEventListener('DOMContentLoaded', () => {
 // mobile menu
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
@@ -90,3 +67,4 @@ tailwind.config = {
     e.target.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = true);
     document.getElementById('inquiryOk').classList.remove('hidden');
   });
+});
