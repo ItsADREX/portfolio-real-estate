@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Ilé — luxury homes, curated short-lets and trusted property advisory in Lagos and Abuja. Discover residences in Banana Island, Ikoyi, Lekki and beyond." />
+<title>Ilé · Luxury Real Estate · Lagos & Abuja</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="script.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header id="nav" class="nav-light fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
+    <a href="#" class="nav-logo font-serif text-3xl tracking-tight text-cream">Ilé.</a>
+    <nav class="hidden md:flex items-center gap-9 text-sm text-cream">
+      <a href="#listings" class="nav-link">Listings</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#journal" class="nav-link">Journal</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta hidden md:inline-flex items-center gap-2 px-5 py-2.5 text-sm border border-cream text-cream rounded-full hover:bg-cream hover:text-ink transition">
+      Speak with an advisor
+    </a>
+    <button id="menuBtn" class="md:hidden text-cream p-2" aria-label="Menu">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-ink/10 px-6 py-6 flex flex-col gap-5 text-ink">
+    <a href="#listings">Listings</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#journal">Journal</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn-dark inline-flex justify-center px-5 py-3 rounded-full">Speak with an advisor</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="relative min-h-screen flex items-end overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=80" class="hero-img absolute inset-0 w-full h-full object-cover" alt="Modern luxury home"/>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-black/60"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-10 pb-20 md:pb-28 pt-32 w-full">
+    <p class="reveal text-cream/85 text-xs tracking-[0.4em] uppercase mb-6">Lagos · Abuja · Banana Island</p>
+    <h1 class="reveal font-serif text-5xl sm:text-6xl md:text-8xl text-cream leading-[1.02] max-w-4xl">
+      Where you <em class="italic font-light">arrive</em>,<br/>
+      and finally <em class="italic font-light">stay</em>.
+    </h1>
+    <p class="reveal mt-7 max-w-xl text-cream/80 text-base md:text-lg leading-relaxed">
+      Ilé curates a quiet portfolio of residences for the people who chose Lagos with intention. Buy, lease, or stay for a season.
+    </p>
+
+    <div class="reveal mt-9 flex flex-wrap gap-3">
+      <a href="#listings" class="btn-terra px-7 py-3.5 rounded-full text-sm font-medium">Explore Residences</a>
+      <a href="#about" class="px-7 py-3.5 rounded-full text-sm font-medium border border-cream/40 text-cream hover:bg-cream hover:text-ink transition">About Ilé</a>
+    </div>
+  </div>
+
+  <!-- search bar -->
+  <div class="reveal absolute bottom-0 left-0 right-0 mx-5 md:mx-10 max-w-7xl md:left-1/2 md:-translate-x-1/2 translate-y-1/2 z-20">
+    <div class="bg-cream border border-ink/10 rounded-2xl shadow-xl p-3 md:p-4 grid grid-cols-2 md:grid-cols-5 gap-2 md:gap-3 items-center">
+      <div class="md:col-span-2 px-3 md:px-4">
+        <p class="text-[10px] uppercase tracking-widest text-stone mb-1">Location</p>
+        <select class="w-full bg-transparent text-sm text-ink focus:outline-none">
+          <option>All locations</option>
+          <option>Banana Island</option>
+          <option>Ikoyi</option>
+          <option>Lekki Phase 1</option>
+          <option>Lekki Phase 2</option>
+          <option>Victoria Island</option>
+          <option>Maitama, Abuja</option>
+          <option>Asokoro, Abuja</option>
+        </select>
+      </div>
+      <div class="px-3 md:px-4 md:border-l md:border-ink/10">
+        <p class="text-[10px] uppercase tracking-widest text-stone mb-1">Type</p>
+        <select class="w-full bg-transparent text-sm text-ink focus:outline-none">
+          <option>Any</option>
+          <option>Apartment</option>
+          <option>Penthouse</option>
+          <option>Detached House</option>
+          <option>Townhouse</option>
+          <option>Land</option>
+        </select>
+      </div>
+      <div class="px-3 md:px-4 md:border-l md:border-ink/10">
+        <p class="text-[10px] uppercase tracking-widest text-stone mb-1">Bedrooms</p>
+        <select class="w-full bg-transparent text-sm text-ink focus:outline-none">
+          <option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option><option>5+</option>
+        </select>
+      </div>
+      <button class="btn-dark md:col-span-1 col-span-2 px-6 py-3 rounded-xl text-sm font-medium">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- spacer for floating search -->
+<div class="h-20 md:h-16"></div>
+
+<!-- ===== TRUST STRIP ===== -->
+<section class="py-10 px-5 md:px-10 border-y border-ink/10">
+  <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-12 gap-y-4 text-stone text-xs uppercase tracking-[0.25em]">
+    <span>Featured in BellaNaija</span>
+    <span class="text-mist">·</span>
+    <span>BusinessDay Top Agents 2025</span>
+    <span class="text-mist">·</span>
+    <span>Member · NIESV</span>
+    <span class="text-mist">·</span>
+    <span>Banana Island Listing Partner</span>
+  </div>
+</section>
+
+<!-- ===== FEATURED LISTINGS ===== -->
+<section id="listings" class="py-20 md:py-32 px-5 md:px-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+      <div>
+        <p class="text-terracotta text-xs uppercase tracking-[0.3em] mb-4">Featured</p>
+        <h2 class="font-serif text-4xl md:text-6xl leading-tight">Residences worth <em class="italic font-light">slowing down</em> for.</h2>
+      </div>
+      <div class="flex gap-2 self-start md:self-end">
+        <button data-filter="all" class="filter-btn filter-active px-5 py-2.5 rounded-full text-xs uppercase tracking-widest border border-ink">All</button>
+        <button data-filter="sale" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest border border-ink/20 text-stone hover:border-ink hover:text-ink transition">For Sale</button>
+        <button data-filter="lease" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest border border-ink/20 text-stone hover:border-ink hover:text-ink transition">Lease</button>
+        <button data-filter="shortlet" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-widest border border-ink/20 text-stone hover:border-ink hover:text-ink transition">Short-Let</button>
+      </div>
+    </div>
+
+    <div id="listingGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12"></div>
+
+    <div class="reveal text-center mt-16">
+      <a href="#" class="btn-outline inline-flex px-8 py-3.5 rounded-full text-sm font-medium">View all 142 residences →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HERO PROPERTY SHOWCASE ===== -->
+<section class="py-20 md:py-32 px-5 md:px-10 bg-paper border-y border-ink/10">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+    <div class="reveal relative">
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80" class="w-full aspect-[4/5] object-cover rounded-sm" alt="Featured residence"/>
+      <div class="hidden md:block absolute -bottom-8 -right-8 bg-cream border border-ink/10 rounded-sm p-6 max-w-xs shadow-xl">
+        <p class="text-xs uppercase tracking-widest text-stone">Estate Showcase</p>
+        <p class="font-serif text-2xl mt-1">The Banyan Residences</p>
+        <p class="text-sm text-stone mt-2">7 bespoke duplexes · Banana Island</p>
+        <p class="font-serif text-xl text-terracotta mt-3">From ₦1.85B</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="text-terracotta text-xs uppercase tracking-[0.3em] mb-4">Estate Showcase</p>
+      <h2 class="font-serif text-4xl md:text-6xl leading-tight mb-6">The Banyan, by <em class="italic font-light">Ilé</em>.</h2>
+      <p class="text-charcoal/75 leading-relaxed text-lg mb-5">
+        Seven bespoke duplexes on Banana Island, set around a private courtyard and 25-metre lap pool. Designed by Studio Contra. Built to last three generations.
+      </p>
+      <p class="text-charcoal/65 leading-relaxed mb-8">
+        Each home is delivered with marble-clad kitchens, a private cinema, smart-home wiring throughout, and a separate staff and security wing. Limited to seven owners.
+      </p>
+
+      <div class="grid grid-cols-3 gap-6 mb-8">
+        <div><p class="font-serif text-3xl">7</p><p class="text-xs uppercase tracking-widest text-stone mt-1">Residences</p></div>
+        <div><p class="font-serif text-3xl">680m²</p><p class="text-xs uppercase tracking-widest text-stone mt-1">Avg. floor</p></div>
+        <div><p class="font-serif text-3xl">2026</p><p class="text-xs uppercase tracking-widest text-stone mt-1">Completion</p></div>
+      </div>
+
+      <div class="flex gap-3 flex-wrap">
+        <a href="#" class="btn-dark px-7 py-3 rounded-full text-sm font-medium">Request brochure</a>
+        <a href="#" class="btn-outline px-7 py-3 rounded-full text-sm font-medium">Schedule a viewing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-20 md:py-32 px-5 md:px-10">
+  <div class="max-w-5xl mx-auto text-center">
+    <p class="reveal text-terracotta text-xs uppercase tracking-[0.3em] mb-5">About Ilé</p>
+    <h2 class="reveal font-serif text-4xl md:text-6xl leading-tight">
+      A small firm, with a <em class="italic font-light">long memory</em>.
+    </h2>
+    <p class="reveal mt-7 text-charcoal/75 leading-relaxed text-lg max-w-3xl mx-auto">
+      Ilé began with a single instruction: build the firm we wished existed. One that returns calls. That speaks plainly. That treats every home — and every owner — like a private commission, not a listing.
+    </p>
+    <p class="reveal mt-5 text-charcoal/65 leading-relaxed max-w-2xl mx-auto">
+      Today we represent a curated portfolio of residences across Lagos and Abuja, and a discreet roster of buyers who value discretion as much as design.
+    </p>
+
+    <div class="reveal mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10 text-left max-w-4xl mx-auto">
+      <div>
+        <p class="font-serif text-5xl">142</p>
+        <div class="ornament-line my-3"></div>
+        <p class="text-xs uppercase tracking-widest text-stone">Residences sold</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl">₦68B</p>
+        <div class="ornament-line my-3"></div>
+        <p class="text-xs uppercase tracking-widest text-stone">Transacted in 2025</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl">38</p>
+        <div class="ornament-line my-3"></div>
+        <p class="text-xs uppercase tracking-widest text-stone">Avg. days on market</p>
+      </div>
+      <div>
+        <p class="font-serif text-5xl">9.4<span class="text-2xl">/10</span></p>
+        <div class="ornament-line my-3"></div>
+        <p class="text-xs uppercase tracking-widest text-stone">Client satisfaction</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-20 md:py-32 px-5 md:px-10 bg-paper border-y border-ink/10">
+  <div class="max-w-7xl mx-auto">
+    <div class="reveal mb-14 max-w-3xl">
+      <p class="text-terracotta text-xs uppercase tracking-[0.3em] mb-4">Services</p>
+      <h2 class="font-serif text-4xl md:text-6xl leading-tight">Four ways we work, <em class="italic font-light">together</em>.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-x-12 gap-y-12">
+      <div class="reveal flex gap-6">
+        <span class="font-serif text-5xl text-terracotta leading-none">01</span>
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl mb-3">Sales Advisory</h3>
+          <p class="text-charcoal/70 leading-relaxed">For sellers seeking a quiet, qualified sale and buyers looking for the right address. Off-market access included.</p>
+        </div>
+      </div>
+      <div class="reveal flex gap-6">
+        <span class="font-serif text-5xl text-terracotta leading-none">02</span>
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl mb-3">Long-Term Leasing</h3>
+          <p class="text-charcoal/70 leading-relaxed">Tenant matching, contract drafting and ongoing tenancy management. We handle the mess so the relationship stays intact.</p>
+        </div>
+      </div>
+      <div class="reveal flex gap-6">
+        <span class="font-serif text-5xl text-terracotta leading-none">03</span>
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl mb-3">Curated Short-Lets</h3>
+          <p class="text-charcoal/70 leading-relaxed">Editorial-grade short stays for visiting executives, families and international guests. Concierge included.</p>
+        </div>
+      </div>
+      <div class="reveal flex gap-6">
+        <span class="font-serif text-5xl text-terracotta leading-none">04</span>
+        <div>
+          <h3 class="font-serif text-2xl md:text-3xl mb-3">Property Management</h3>
+          <p class="text-charcoal/70 leading-relaxed">Full-service management for absentee owners — utilities, security, refurbishments, monthly reporting.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIAL ===== -->
+<section class="py-20 md:py-32 px-5 md:px-10">
+  <div class="max-w-4xl mx-auto text-center reveal">
+    <svg class="w-10 h-10 mx-auto text-terracotta mb-8" viewBox="0 0 32 32" fill="currentColor"><path d="M0 18.5c0-7 4-13 11-17l2 3c-4 3-7 7-7 11h6v11H0V18.5zm17 0c0-7 4-13 11-17l2 3c-4 3-7 7-7 11h6v11H17V18.5z"/></svg>
+    <p class="font-serif text-2xl md:text-4xl leading-snug italic font-light">
+      "Ilé sold our family home in three weeks at full asking. They returned every call, drafted every clause, and never once made us feel like a transaction."
+    </p>
+    <p class="mt-9 uppercase tracking-[0.3em] text-xs text-stone">Mrs. & Mr. Odimegwu · Old Ikoyi</p>
+  </div>
+</section>
+
+<!-- ===== JOURNAL ===== -->
+<section id="journal" class="py-20 md:py-32 px-5 md:px-10 bg-paper border-y border-ink/10">
+  <div class="max-w-7xl mx-auto">
+    <div class="reveal flex items-end justify-between mb-12">
+      <div>
+        <p class="text-terracotta text-xs uppercase tracking-[0.3em] mb-4">Journal</p>
+        <h2 class="font-serif text-4xl md:text-6xl">Notes from the <em class="italic font-light">market</em>.</h2>
+      </div>
+      <a href="#" class="hidden md:inline-flex text-sm text-ink hover:text-terracotta nav-link">All articles →</a>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <article class="reveal group">
+        <div class="overflow-hidden rounded-sm aspect-[4/3] mb-5">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt=""/>
+        </div>
+        <p class="text-xs uppercase tracking-widest text-stone mb-2">Market Report · Q1 2026</p>
+        <h3 class="font-serif text-2xl mb-3 leading-snug">Lagos luxury inventory tightens for the third consecutive quarter.</h3>
+        <p class="text-charcoal/65 text-sm leading-relaxed">Banana Island, Old Ikoyi and Maitama lead the squeeze. What it means for buyers and sellers in 2026.</p>
+      </article>
+      <article class="reveal group">
+        <div class="overflow-hidden rounded-sm aspect-[4/3] mb-5">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt=""/>
+        </div>
+        <p class="text-xs uppercase tracking-widest text-stone mb-2">Buyer's Guide</p>
+        <h3 class="font-serif text-2xl mb-3 leading-snug">A diaspora buyer's checklist for Lagos real estate.</h3>
+        <p class="text-charcoal/65 text-sm leading-relaxed">From C of O verification to escrow — the eight steps that protect every kobo of your purchase.</p>
+      </article>
+      <article class="reveal group">
+        <div class="overflow-hidden rounded-sm aspect-[4/3] mb-5">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt=""/>
+        </div>
+        <p class="text-xs uppercase tracking-widest text-stone mb-2">Design</p>
+        <h3 class="font-serif text-2xl mb-3 leading-snug">The five Lagos developers redefining luxury in 2026.</h3>
+        <p class="text-charcoal/65 text-sm leading-relaxed">From Studio Contra to Cosgrove — the names shaping the next decade of Lagos residential design.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-20 md:py-32 px-5 md:px-10">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-14 md:gap-20 items-start">
+    <div class="reveal">
+      <p class="text-terracotta text-xs uppercase tracking-[0.3em] mb-4">Contact</p>
+      <h2 class="font-serif text-4xl md:text-6xl leading-tight mb-7">
+        Begin the <em class="italic font-light">conversation</em>.
+      </h2>
+      <p class="text-charcoal/70 leading-relaxed mb-8">
+        Whether you're buying, selling, leasing, or simply exploring, write to us. An advisor will respond within one business day, in confidence.
+      </p>
+
+      <div class="space-y-5 text-charcoal/85">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-stone mb-1">Lagos office</p>
+          <p>14 Bourdillon Road, Ikoyi.</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-widest text-stone mb-1">Abuja office</p>
+          <p>Plot 1093 Gana Street, Maitama.</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-widest text-stone mb-1">Direct line</p>
+          <p>+234 802 410 0099 · advisors@ile.ng</p>
+        </div>
+      </div>
+    </div>
+
+    <form id="inquiryForm" class="reveal space-y-1">
+      <input class="field w-full" placeholder="Full name" required />
+      <input class="field w-full" placeholder="Email" type="email" required />
+      <input class="field w-full" placeholder="Phone" />
+      <select class="field w-full" required>
+        <option value="" disabled selected>I'm interested in...</option>
+        <option>Buying a residence</option>
+        <option>Selling a property</option>
+        <option>Long-term lease</option>
+        <option>Short-let booking</option>
+        <option>Property management</option>
+        <option>Investment advisory</option>
+      </select>
+      <textarea class="field w-full" rows="4" placeholder="Tell us a little about what you're looking for"></textarea>
+      <button type="submit" class="btn-dark mt-8 px-8 py-4 rounded-full text-sm font-medium w-full md:w-auto">Send inquiry</button>
+      <p id="inquiryOk" class="hidden text-terracotta text-sm pt-4">Thank you. An advisor will be in touch within one business day.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-ink text-cream/80 px-5 md:px-10 py-16 mt-10">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <p class="font-serif text-4xl text-cream">Ilé.</p>
+      <p class="mt-4 max-w-sm text-cream/55 leading-relaxed">A discreet real estate firm representing residences in Lagos, Abuja and select coastal towns. Sales, leasing, short-lets and management.</p>
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-widest text-cream/45 mb-4">Explore</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#listings" class="hover:text-terracotta">Listings</a></li>
+        <li><a href="#services" class="hover:text-terracotta">Services</a></li>
+        <li><a href="#about" class="hover:text-terracotta">About</a></li>
+        <li><a href="#journal" class="hover:text-terracotta">Journal</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-widest text-cream/45 mb-4">Reach us</p>
+      <ul class="space-y-2 text-sm">
+        <li>+234 802 410 0099</li>
+        <li>advisors@ile.ng</li>
+        <li>14 Bourdillon Road, Ikoyi</li>
+      </ul>
+      <div class="flex gap-3 mt-5">
+        <a href="#" class="w-9 h-9 inline-flex items-center justify-center border border-cream/20 rounded-full hover:border-terracotta hover:text-terracotta transition text-xs">IG</a>
+        <a href="#" class="w-9 h-9 inline-flex items-center justify-center border border-cream/20 rounded-full hover:border-terracotta hover:text-terracotta transition text-xs">LI</a>
+        <a href="#" class="w-9 h-9 inline-flex items-center justify-center border border-cream/20 rounded-full hover:border-terracotta hover:text-terracotta transition text-xs">FB</a>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto mt-14 pt-6 border-t border-cream/10 flex flex-col md:flex-row justify-between text-xs text-cream/40 gap-2">
+    <p>© 2026 Ilé Properties Ltd · NIESV Member</p>
+    <p>Privacy · Terms · Anti-Money-Laundering Policy</p>
+  </div>
+</footer>
+
+</body>
+</html>
